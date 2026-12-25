@@ -16,12 +16,14 @@ FjordOS is a desktop Linux distribution based on Debian, with GNOME. It is made 
 - **A complete set of apps.** Zen and Chromium for the web, Ghostty as the terminal, and apps for mail, calendar, notes, office documents, photos and music. GNOME Software installs more, including from Flathub.
 - **A graphical installer** with full-disk encryption as an option.
 
-<img alt="FjordOS 27 test build at dusk, with system information in the Ghostty terminal" src="https://raw.githubusercontent.com/fjordlinux/.github/main/profile/assets/screenshot-terminal.png">
+<img alt="The FjordOS app list, opened at night over the Lysefjord wallpaper" src="https://raw.githubusercontent.com/fjordlinux/.github/main/profile/assets/screenshot-apps.png">
+
+<img alt="System information in the Ghostty terminal, with the wallpaper blurred behind it" src="https://raw.githubusercontent.com/fjordlinux/.github/main/profile/assets/screenshot-terminal.png">
 
 <sub>A test build in a virtual machine, December 2026. Details will change before the release.</sub>
 
 ## Follow along
 
-The source code and downloads will be published here and at fjord.systems as the first release gets closer. Until then, ideas and questions are welcome in the [issues](https://github.com/fjordlinux/.github/issues).
+The source code is in [fjordlinux/fjordos](https://github.com/fjordlinux/fjordos), under the GPL 3.0. Bug reports, ideas and questions are welcome in its [issues](https://github.com/fjordlinux/fjordos/issues). Downloads will follow at fjord.systems as the first release gets closer.
 
 <sub>FjordOS is an independent project. It is not affiliated with or endorsed by the Debian Project or the GNOME Foundation.</sub>
