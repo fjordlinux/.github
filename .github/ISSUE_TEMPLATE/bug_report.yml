@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in FjordOS doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FjordOS version
+      description: The PRETTY_NAME line in /etc/os-release, or the name of the ISO file
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Computer
+      description: Model, processor and graphics, or the virtual machine you use
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Output of "journalctl -b -p warning", if it helps. Remove anything private first.
+      render: text
